@@ -1,2 +1,2 @@
 # blume-hooks-test
-Public test fixture: hooks trust boundary check for an authorized Google VRP research run.
+Public test fixture used for an authorized security test; no operational content.
